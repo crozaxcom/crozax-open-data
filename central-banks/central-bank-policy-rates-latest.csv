@@ -1,0 +1,36 @@
+country_code,country,central_bank,currency,policy_rate_pct,rate_date,next_decision_utc
+US,"United States","Federal Reserve",USD,3.875,2026-12-08,2027-01-27T19:00:00.000Z
+XM,"Euro area","European Central Bank",EUR,2.5,2026-12-08,2026-12-17T13:15:00.000Z
+GB,"United Kingdom","Bank of England",GBP,4,2026-12-07,2026-12-17T12:00:00.000Z
+JP,"Japan","Bank of Japan",JPY,1.25,2026-12-08,2026-12-18T03:00:00.000Z
+CH,"Switzerland","Swiss National Bank",CHF,0,2026-12-08,
+CA,"Canada","Bank of Canada",CAD,2.5,2026-12-07,2027-01-27T14:45:00.000Z
+AU,"Australia","Reserve Bank of Australia",AUD,4.85,2026-12-03,2027-02-09T03:30:00.000Z
+NZ,"New Zealand","Reserve Bank of New Zealand",NZD,2.75,2026-12-04,
+CN,"China","People's Bank of China",CNY,3,2026-12-08,
+IN,"India","Reserve Bank of India",INR,5.5,2026-10-19,
+PK,"Pakistan","State Bank of Pakistan",PKR,12,2026-10-26,
+SA,"Saudi Arabia","Saudi Central Bank",SAR,4.5,2026-11-30,
+KW,"Kuwait","Central Bank of Kuwait",KWD,3.5,2026-12-08,
+TR,"Turkey","Central Bank of the Republic of Turkey",TRY,36,2026-12-04,
+RU,"Russia","Bank of Russia",RUB,14,2026-12-08,
+BR,"Brazil","Central Bank of Brazil",BRL,13.75,2026-12-08,
+MX,"Mexico","Bank of Mexico",MXN,6.25,2026-12-08,
+ZA,"South Africa","South African Reserve Bank",ZAR,7.25,2026-12-07,
+KR,"South Korea","Bank of Korea",KRW,3,2026-11-02,
+ID,"Indonesia","Bank Indonesia",IDR,6,2026-12-08,
+MY,"Malaysia","Bank Negara Malaysia",MYR,2.75,2026-12-08,
+TH,"Thailand","Bank of Thailand",THB,1,2026-12-03,
+HK,"Hong Kong","Hong Kong Monetary Authority",HKD,4.25,2026-12-07,
+SE,"Sweden","Sveriges Riksbank",SEK,2,2026-12-08,
+NO,"Norway","Norges Bank",NOK,4.5,2026-12-07,
+DK,"Denmark","Danmarks Nationalbank",DKK,2.1,2026-12-07,
+PL,"Poland","National Bank of Poland",PLN,3.75,2026-12-08,
+CZ,"Czech Republic","Czech National Bank",CZK,4,2026-12-07,
+HU,"Hungary","Magyar Nemzeti Bank",HUF,5.5,2026-12-02,
+IL,"Israel","Bank of Israel",ILS,3.25,2026-11-30,
+CL,"Chile","Central Bank of Chile",CLP,4.5,2026-12-07,
+CO,"Colombia","Central Bank of Colombia",COP,12.25,2026-12-02,
+PE,"Peru","Central Reserve Bank of Peru",PEN,4.5,2026-12-01,
+IS,"Iceland","Central Bank of Iceland",ISK,8,2026-12-08,
+RO,"Romania","National Bank of Romania",RON,6.5,2026-12-08,

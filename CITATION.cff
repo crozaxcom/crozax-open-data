@@ -1,10 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
-title: "Pakistan Gold and Dollar Rates (Daily, CROZAX)"
+title: "CROZAX Open Data"
 authors:
   - name: "CROZAX"
     website: "https://crozax.com"
-url: "https://crozax.com/gold-rate-history"
-repository-code: "https://github.com/crozaxcom/pakistan-gold-dollar-rates"
+url: "https://github.com/crozaxcom/crozax-open-data"
 license: CC-BY-4.0
 date-released: 2026-12-11
