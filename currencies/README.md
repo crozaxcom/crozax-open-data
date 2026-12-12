@@ -1,6 +1,6 @@
 # World Currency Exchange Rates vs US Dollar (Daily)
 
-How many units of each currency one US dollar buys, every day, for 160 currencies (ISO 4217). From 2026-09-02 to 2026-12-10. The wide file has the 40 most used currencies as columns (easy in Excel or Google Sheets); the long file has every currency, one row per day and currency.
+How many units of each currency one US dollar buys, every day, for 160 currencies (ISO 4217). From 2024-12-11 to 2026-12-11. The wide file has the 40 most used currencies as columns (easy in Excel or Google Sheets); the long file has every currency, one row per day and currency.
 
 ## Columns
 

@@ -1,6 +1,6 @@
 # Pakistan Gold and Dollar Rates (Daily, CROZAX)
 
-Daily USD/PKR interbank rate and reference gold rates in Pakistan (24K and 22K per tola, 24K per 10 grams). USD/PKR from 2024-11-01, gold from 2026-11-18, latest row 2026-12-11. Live: https://crozax.com/gold-rate-pakistan and https://crozax.com/dollar-rate-pakistan.
+Daily USD/PKR interbank rate and reference gold rates in Pakistan (24K and 22K per tola, 24K per 10 grams). USD/PKR from 2024-11-01, gold from 2026-11-18, latest row 2026-12-12. Live: https://crozax.com/gold-rate-pakistan and https://crozax.com/dollar-rate-pakistan.
 
 ## Columns
 
