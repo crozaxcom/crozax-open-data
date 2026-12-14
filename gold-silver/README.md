@@ -1,6 +1,6 @@
 # Gold and Silver Spot Prices (Daily OHLC, CROZAX)
 
-Daily open, high, low and close of spot gold (XAU) and silver (XAG) in US dollars per troy ounce, recorded by CROZAX from live readings every few minutes. From 2026-11-18 to 2026-12-13, one row per Pakistan-time day, growing every day. Live: https://crozax.com/gold-rate-pakistan.
+Daily open, high, low and close of spot gold (XAU) and silver (XAG) in US dollars per troy ounce, recorded by CROZAX from live readings every few minutes. From 2026-11-18 to 2026-12-14, one row per Pakistan-time day, growing every day. Live: https://crozax.com/gold-rate-pakistan.
 
 ## Columns
 
