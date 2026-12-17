@@ -1329,6 +1329,7 @@ DFEDTARL,"Federal Funds Rate",2026-12-12,4
 DFEDTARL,"Federal Funds Rate",2026-12-13,4
 DFEDTARL,"Federal Funds Rate",2026-12-14,4
 DFEDTARL,"Federal Funds Rate",2026-12-15,4
+DFEDTARL,"Federal Funds Rate",2026-12-16,4
 DFEDTARU,"Federal Funds Rate",2024-01-01,5.5
 DFEDTARU,"Federal Funds Rate",2024-01-02,5.5
 DFEDTARU,"Federal Funds Rate",2024-01-03,5.5
@@ -2409,6 +2410,7 @@ DFEDTARU,"Federal Funds Rate",2026-12-12,4.25
 DFEDTARU,"Federal Funds Rate",2026-12-13,4.25
 DFEDTARU,"Federal Funds Rate",2026-12-14,4.25
 DFEDTARU,"Federal Funds Rate",2026-12-15,4.25
+DFEDTARU,"Federal Funds Rate",2026-12-16,4.25
 DGORDER,"Durable Goods Orders",2024-01-01,280614
 DGORDER,"Durable Goods Orders",2024-02-01,282623
 DGORDER,"Durable Goods Orders",2024-03-01,287423
@@ -3523,6 +3525,7 @@ ECBMRRFR,"Main Refinancing Rate",2026-12-12,2.65
 ECBMRRFR,"Main Refinancing Rate",2026-12-13,2.65
 ECBMRRFR,"Main Refinancing Rate",2026-12-14,2.65
 ECBMRRFR,"Main Refinancing Rate",2026-12-15,2.65
+ECBMRRFR,"Main Refinancing Rate",2026-12-16,2.65
 HOUST,"Housing Starts",2024-01-01,1378
 HOUST,"Housing Starts",2024-02-01,1555
 HOUST,"Housing Starts",2024-03-01,1297
@@ -3971,8 +3974,8 @@ RSAFS,"Retail Sales",2025-06-01,691883
 RSAFS,"Retail Sales",2025-07-01,698280
 RSAFS,"Retail Sales",2025-08-01,700407
 RSAFS,"Retail Sales",2025-09-01,700614
-RSAFS,"Retail Sales",2025-10-01,700427
-RSAFS,"Retail Sales",2025-11-01,705453
+RSAFS,"Retail Sales",2025-10-01,700408
+RSAFS,"Retail Sales",2025-11-01,704706
 RSAFS,"Retail Sales",2025-12-01,706264
 RSAFS,"Retail Sales",2026-01-01,701860
 RSAFS,"Retail Sales",2026-02-01,707959
@@ -3982,8 +3985,9 @@ RSAFS,"Retail Sales",2026-05-01,731415
 RSAFS,"Retail Sales",2026-06-01,732898
 RSAFS,"Retail Sales",2026-07-01,729915
 RSAFS,"Retail Sales",2026-08-01,740502
-RSAFS,"Retail Sales",2026-09-01,746637
-RSAFS,"Retail Sales",2026-10-01,748220
+RSAFS,"Retail Sales",2026-09-01,746553
+RSAFS,"Retail Sales",2026-10-01,748693
+RSAFS,"Retail Sales",2026-11-01,748738
 RSFSXMV,"Core Retail Sales",2024-01-01,530096
 RSFSXMV,"Core Retail Sales",2024-02-01,533091
 RSFSXMV,"Core Retail Sales",2024-03-01,534365
@@ -4005,8 +4009,8 @@ RSFSXMV,"Core Retail Sales",2025-06-01,559009
 RSFSXMV,"Core Retail Sales",2025-07-01,562188
 RSFSXMV,"Core Retail Sales",2025-08-01,564016
 RSFSXMV,"Core Retail Sales",2025-09-01,564269
-RSFSXMV,"Core Retail Sales",2025-10-01,565211
-RSFSXMV,"Core Retail Sales",2025-11-01,569217
+RSFSXMV,"Core Retail Sales",2025-10-01,565599
+RSFSXMV,"Core Retail Sales",2025-11-01,568198
 RSFSXMV,"Core Retail Sales",2025-12-01,570500
 RSFSXMV,"Core Retail Sales",2026-01-01,567038
 RSFSXMV,"Core Retail Sales",2026-02-01,571370
@@ -4016,8 +4020,9 @@ RSFSXMV,"Core Retail Sales",2026-05-01,593513
 RSFSXMV,"Core Retail Sales",2026-06-01,591943
 RSFSXMV,"Core Retail Sales",2026-07-01,591337
 RSFSXMV,"Core Retail Sales",2026-08-01,601001
-RSFSXMV,"Core Retail Sales",2026-09-01,607409
-RSFSXMV,"Core Retail Sales",2026-10-01,611226
+RSFSXMV,"Core Retail Sales",2026-09-01,607336
+RSFSXMV,"Core Retail Sales",2026-10-01,610969
+RSFSXMV,"Core Retail Sales",2026-11-01,611045
 UNRATE,"Unemployment Rate",2024-01-01,3.7
 UNRATE,"Unemployment Rate",2024-02-01,3.9
 UNRATE,"Unemployment Rate",2024-03-01,3.9
