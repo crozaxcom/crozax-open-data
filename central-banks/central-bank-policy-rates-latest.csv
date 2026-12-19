@@ -2,7 +2,7 @@ country_code,country,central_bank,currency,policy_rate_pct,rate_date,next_decisi
 US,"United States","Federal Reserve",USD,4.125,2026-12-15,2027-01-27T19:00:00.000Z
 XM,"Euro area","European Central Bank",EUR,2.5,2026-12-15,2027-02-04T13:15:00.000Z
 GB,"United Kingdom","Bank of England",GBP,4,2026-12-14,2027-02-04T12:00:00.000Z
-JP,"Japan","Bank of Japan",JPY,1.25,2026-12-15,2026-12-18T03:00:00.000Z
+JP,"Japan","Bank of Japan",JPY,1.25,2026-12-15,2027-01-22T03:00:00.000Z
 CH,"Switzerland","Swiss National Bank",CHF,0,2026-12-15,
 CA,"Canada","Bank of Canada",CAD,2.75,2026-12-11,2027-01-27T14:45:00.000Z
 AU,"Australia","Reserve Bank of Australia",AUD,4.85,2026-12-10,2027-02-09T03:30:00.000Z
