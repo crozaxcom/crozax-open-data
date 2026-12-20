@@ -4,13 +4,13 @@ Free market datasets from [CROZAX](https://crozax.com), updated automatically. G
 
 | Dataset | Folder | Latest | Kaggle |
 |---|---|---|---|
-| Pakistan Gold and Dollar Rates (Daily, CROZAX) | [pakistan/](pakistan/) | 2026-12-19 | [link](https://www.kaggle.com/datasets/crozax/pakistan-gold-and-dollar-rates) |
-| Gold and Silver Spot Prices (Daily OHLC, CROZAX) | [gold-silver/](gold-silver/) | 2026-12-19 | [link](https://www.kaggle.com/datasets/crozax/gold-and-silver-spot-prices-daily) |
-| World Currency Exchange Rates vs US Dollar (Daily) | [currencies/](currencies/) | 2026-12-18 | [link](https://www.kaggle.com/datasets/crozax/world-currency-exchange-rates-daily) |
-| Central Bank Policy Interest Rates Worldwide | [central-banks/](central-banks/) | 2026-12-19 | [link](https://www.kaggle.com/datasets/crozax/central-bank-policy-interest-rates) |
+| Pakistan Gold and Dollar Rates (Daily, CROZAX) | [pakistan/](pakistan/) | 2026-12-20 | [link](https://www.kaggle.com/datasets/crozax/pakistan-gold-and-dollar-rates) |
+| Gold and Silver Spot Prices (Daily OHLC, CROZAX) | [gold-silver/](gold-silver/) | 2026-12-20 | [link](https://www.kaggle.com/datasets/crozax/gold-and-silver-spot-prices-daily) |
+| World Currency Exchange Rates vs US Dollar (Daily) | [currencies/](currencies/) | 2026-12-19 | [link](https://www.kaggle.com/datasets/crozax/world-currency-exchange-rates-daily) |
+| Central Bank Policy Interest Rates Worldwide | [central-banks/](central-banks/) | 2026-12-20 | [link](https://www.kaggle.com/datasets/crozax/central-bank-policy-interest-rates) |
 | US and Euro Area Economic Indicators (Monthly) | [economic-indicators/](economic-indicators/) | 2026-12-18 | [link](https://www.kaggle.com/datasets/crozax/us-and-euro-economic-indicators) |
 | CFTC COT Positioning: Gold, Forex, Indices | [cot/](cot/) | 2026-12-16 | [link](https://www.kaggle.com/datasets/crozax/cftc-commitments-of-traders-gold-forex) |
-| CROZAX Market Articles Index | [articles/](articles/) | 2026-12-18 |  |
+| CROZAX Market Articles Index | [articles/](articles/) | 2026-12-19 |  |
 
 ## License
 
