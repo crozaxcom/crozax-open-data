@@ -1,0 +1,20 @@
+{
+  "classes": [
+    "Business",
+    "Crypto",
+    "Fed",
+    "Forex",
+    "Gold",
+    "Macro",
+    "Oil",
+    "Other",
+    "Pakistan",
+    "Stocks",
+    "Tech & AI",
+    "World"
+  ],
+  "n_articles": 159,
+  "cv_accuracy": 0.647,
+  "cv_macro_f1": 0.565,
+  "majority_baseline": 0.151
+}
