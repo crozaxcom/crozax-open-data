@@ -43,7 +43,8 @@ ADXTNO,"Core Durable Goods Orders",2026-06-01,222226
 ADXTNO,"Core Durable Goods Orders",2026-07-01,223813
 ADXTNO,"Core Durable Goods Orders",2026-08-01,224569
 ADXTNO,"Core Durable Goods Orders",2026-09-01,225716
-ADXTNO,"Core Durable Goods Orders",2026-10-01,226875
+ADXTNO,"Core Durable Goods Orders",2026-10-01,226865
+ADXTNO,"Core Durable Goods Orders",2026-11-01,226313
 BOPGSTB,"Trade Balance",2024-01-01,-63925
 BOPGSTB,"Trade Balance",2024-02-01,-63253
 BOPGSTB,"Trade Balance",2024-03-01,-61925
@@ -1336,6 +1337,7 @@ DFEDTARL,"Federal Funds Rate",2026-12-19,4
 DFEDTARL,"Federal Funds Rate",2026-12-20,4
 DFEDTARL,"Federal Funds Rate",2026-12-21,4
 DFEDTARL,"Federal Funds Rate",2026-12-22,4
+DFEDTARL,"Federal Funds Rate",2026-12-23,4
 DFEDTARU,"Federal Funds Rate",2024-01-01,5.5
 DFEDTARU,"Federal Funds Rate",2024-01-02,5.5
 DFEDTARU,"Federal Funds Rate",2024-01-03,5.5
@@ -2423,6 +2425,7 @@ DFEDTARU,"Federal Funds Rate",2026-12-19,4.25
 DFEDTARU,"Federal Funds Rate",2026-12-20,4.25
 DFEDTARU,"Federal Funds Rate",2026-12-21,4.25
 DFEDTARU,"Federal Funds Rate",2026-12-22,4.25
+DFEDTARU,"Federal Funds Rate",2026-12-23,4.25
 DGORDER,"Durable Goods Orders",2024-01-01,280614
 DGORDER,"Durable Goods Orders",2024-02-01,282623
 DGORDER,"Durable Goods Orders",2024-03-01,287423
@@ -2456,7 +2459,8 @@ DGORDER,"Durable Goods Orders",2026-06-01,335779
 DGORDER,"Durable Goods Orders",2026-07-01,338700
 DGORDER,"Durable Goods Orders",2026-08-01,339185
 DGORDER,"Durable Goods Orders",2026-09-01,346022
-DGORDER,"Durable Goods Orders",2026-10-01,346848
+DGORDER,"Durable Goods Orders",2026-10-01,346253
+DGORDER,"Durable Goods Orders",2026-11-01,340567
 ECBMRRFR,"Main Refinancing Rate",2024-01-01,4.5
 ECBMRRFR,"Main Refinancing Rate",2024-01-02,4.5
 ECBMRRFR,"Main Refinancing Rate",2024-01-03,4.5
@@ -3544,6 +3548,7 @@ ECBMRRFR,"Main Refinancing Rate",2026-12-19,2.65
 ECBMRRFR,"Main Refinancing Rate",2026-12-20,2.65
 ECBMRRFR,"Main Refinancing Rate",2026-12-21,2.65
 ECBMRRFR,"Main Refinancing Rate",2026-12-22,2.65
+ECBMRRFR,"Main Refinancing Rate",2026-12-23,2.9
 HOUST,"Housing Starts",2024-01-01,1378
 HOUST,"Housing Starts",2024-02-01,1555
 HOUST,"Housing Starts",2024-03-01,1297
@@ -3610,9 +3615,10 @@ HSN1F,"New Home Sales",2026-04-01,641
 HSN1F,"New Home Sales",2026-05-01,636
 HSN1F,"New Home Sales",2026-06-01,680
 HSN1F,"New Home Sales",2026-07-01,644
-HSN1F,"New Home Sales",2026-08-01,680
-HSN1F,"New Home Sales",2026-09-01,614
-HSN1F,"New Home Sales",2026-10-01,701
+HSN1F,"New Home Sales",2026-08-01,665
+HSN1F,"New Home Sales",2026-09-01,615
+HSN1F,"New Home Sales",2026-10-01,632
+HSN1F,"New Home Sales",2026-11-01,562
 ICSA,"Unemployment Claims",2024-01-06,201000
 ICSA,"Unemployment Claims",2024-01-13,195000
 ICSA,"Unemployment Claims",2024-01-20,224000
@@ -3866,10 +3872,11 @@ PCE,"Personal Spending",2026-03-01,21692.9
 PCE,"Personal Spending",2026-04-01,21856.9
 PCE,"Personal Spending",2026-05-01,22027.2
 PCE,"Personal Spending",2026-06-01,22095.5
-PCE,"Personal Spending",2026-07-01,22147.6
-PCE,"Personal Spending",2026-08-01,22361.2
-PCE,"Personal Spending",2026-09-01,22498.3
-PCE,"Personal Spending",2026-10-01,22562.2
+PCE,"Personal Spending",2026-07-01,22139.3
+PCE,"Personal Spending",2026-08-01,22349.7
+PCE,"Personal Spending",2026-09-01,22493.4
+PCE,"Personal Spending",2026-10-01,22543.5
+PCE,"Personal Spending",2026-11-01,22632.8
 PCEPILFE,"Core PCE Price Index",2024-01-01,121.201
 PCEPILFE,"Core PCE Price Index",2024-02-01,121.57
 PCEPILFE,"Core PCE Price Index",2024-03-01,122.016
@@ -3900,10 +3907,11 @@ PCEPILFE,"Core PCE Price Index",2026-03-01,129.03
 PCEPILFE,"Core PCE Price Index",2026-04-01,129.395
 PCEPILFE,"Core PCE Price Index",2026-05-01,129.796
 PCEPILFE,"Core PCE Price Index",2026-06-01,129.969
-PCEPILFE,"Core PCE Price Index",2026-07-01,130.148
-PCEPILFE,"Core PCE Price Index",2026-08-01,130.505
-PCEPILFE,"Core PCE Price Index",2026-09-01,130.929
-PCEPILFE,"Core PCE Price Index",2026-10-01,131.312
+PCEPILFE,"Core PCE Price Index",2026-07-01,130.153
+PCEPILFE,"Core PCE Price Index",2026-08-01,130.516
+PCEPILFE,"Core PCE Price Index",2026-09-01,130.977
+PCEPILFE,"Core PCE Price Index",2026-10-01,131.387
+PCEPILFE,"Core PCE Price Index",2026-11-01,131.71
 PERMIT,"Building Permits",2024-01-01,1548
 PERMIT,"Building Permits",2024-02-01,1570
 PERMIT,"Building Permits",2024-03-01,1477
@@ -3938,7 +3946,7 @@ PERMIT,"Building Permits",2026-07-01,1433
 PERMIT,"Building Permits",2026-08-01,1403
 PERMIT,"Building Permits",2026-09-01,1398
 PERMIT,"Building Permits",2026-10-01,1297
-PERMIT,"Building Permits",2026-11-01,1191
+PERMIT,"Building Permits",2026-11-01,1214
 PPIFIS,"PPI",2024-01-01,142.576
 PPIFIS,"PPI",2024-02-01,143.356
 PPIFIS,"PPI",2024-03-01,143.521
