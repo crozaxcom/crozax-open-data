@@ -1338,6 +1338,7 @@ DFEDTARL,"Federal Funds Rate",2026-12-20,4
 DFEDTARL,"Federal Funds Rate",2026-12-21,4
 DFEDTARL,"Federal Funds Rate",2026-12-22,4
 DFEDTARL,"Federal Funds Rate",2026-12-23,4
+DFEDTARL,"Federal Funds Rate",2026-12-24,4
 DFEDTARU,"Federal Funds Rate",2024-01-01,5.5
 DFEDTARU,"Federal Funds Rate",2024-01-02,5.5
 DFEDTARU,"Federal Funds Rate",2024-01-03,5.5
@@ -2426,6 +2427,7 @@ DFEDTARU,"Federal Funds Rate",2026-12-20,4.25
 DFEDTARU,"Federal Funds Rate",2026-12-21,4.25
 DFEDTARU,"Federal Funds Rate",2026-12-22,4.25
 DFEDTARU,"Federal Funds Rate",2026-12-23,4.25
+DFEDTARU,"Federal Funds Rate",2026-12-24,4.25
 DGORDER,"Durable Goods Orders",2024-01-01,280614
 DGORDER,"Durable Goods Orders",2024-02-01,282623
 DGORDER,"Durable Goods Orders",2024-03-01,287423
@@ -3773,6 +3775,7 @@ ICSA,"Unemployment Claims",2026-11-21,191000
 ICSA,"Unemployment Claims",2026-11-28,181000
 ICSA,"Unemployment Claims",2026-12-05,195000
 ICSA,"Unemployment Claims",2026-12-12,181000
+ICSA,"Unemployment Claims",2026-12-19,181000
 JTSJOL,"JOLTS Job Openings",2024-01-01,8378
 JTSJOL,"JOLTS Job Openings",2024-02-01,8440
 JTSJOL,"JOLTS Job Openings",2024-03-01,8206
